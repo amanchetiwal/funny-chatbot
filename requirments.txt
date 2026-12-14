@@ -1,6 +1,4 @@
-langchain
-langchain-core
-python-dotenv
-langchain-mistralai
-langchain_huggingface
 streamlit
+langchain-core
+langchain-groq
+python-dotenv
